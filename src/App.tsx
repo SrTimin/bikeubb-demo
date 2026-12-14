@@ -328,7 +328,7 @@ export function App() {
       <div className="flex items-center justify-between gap-2 border-b border-[#D6E0EC] bg-white px-3 py-2 text-xs lg:hidden">
         <div className="flex items-center gap-1.5 font-semibold text-[#002D54]">
           <Smartphone className="size-3.5 text-[#3898EC]" />
-          <span>Maqueta Web BikeUBB</span>
+          <span>Réplica Web BikeUBB</span>
         </div>
         <div className="flex items-center gap-1.5">
           <button
@@ -370,19 +370,26 @@ export function App() {
         {/* Panel lateral de contexto y guía de la maqueta */}
         <aside className="w-full max-w-md space-y-5">
           <div>
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#002D54]/15 bg-white px-3 py-1 text-xs font-semibold text-[#002D54] shadow-2xs">
-              <span className="size-2 rounded-full bg-[#3898EC]" />
-              <span>Maqueta conceptual · Idea de tesis descartada</span>
+            <div className="flex flex-wrap items-center gap-1.5">
+              <div className="inline-flex items-center gap-1.5 rounded-full border border-[#002D54]/15 bg-white px-2.5 py-1 text-[11px] font-semibold text-[#002D54] shadow-2xs">
+                <span className="size-2 rounded-full bg-[#3898EC]" />
+                <span>App Android nativa desde cero</span>
+              </div>
+              <div className="inline-flex items-center rounded-full border border-[#D6E0EC] bg-white/80 px-2.5 py-1 text-[11px] font-medium text-[#4F6074]">
+                Maqueta funcional · Tesis descartada
+              </div>
             </div>
             <h1 className="mt-3 text-3xl font-extrabold tracking-tight text-[#002D54]">
               BikeUBB
             </h1>
             <p className="mt-1.5 text-sm leading-relaxed text-[#4F6074]">
-              Maqueta interactiva nacida de una propuesta de tesis descartada para explorar cómo se
-              vería y operaría una app de bicicleteros en la{" "}
-              <strong>Universidad del Bío-Bío · Campus Concepción</strong>. Funciona 100% en el
-              navegador con datos simulados (<code className="font-mono text-xs">localStorage</code>
-              ), sin backend ni despliegue oficial.
+              Réplica web interactiva de la app Android nativa creada desde cero en{" "}
+              <strong>Kotlin, Jetpack Compose, Room y ZXing QR</strong>. Nació como una propuesta
+              de tesis descartada y se mantiene como <strong>maqueta funcional</strong> (sin
+              despliegue oficial en la{" "}
+              <strong>Universidad del Bío-Bío · Campus Concepción</strong>), con datos simulados en{" "}
+              <code className="font-mono text-xs">localStorage</code> para probar sus flujos sin
+              instalar el APK.
             </p>
           </div>
 
@@ -498,7 +505,7 @@ export function App() {
               className="inline-flex items-center gap-1.5 rounded-full bg-[#002D54] px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#001D38]"
             >
               <Github className="size-3.5" />
-              <span>Código del prototipo (Kotlin)</span>
+              <span>Código Android en GitHub</span>
               <ArrowUpRight className="size-3.5" />
             </a>
             <a

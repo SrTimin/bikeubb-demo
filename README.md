@@ -1,8 +1,8 @@
-# BikeUBB — Maqueta Web Interactiva
+# BikeUBB — Réplica Web Interactiva
 
-Maqueta web 100% frontend e interactiva de **BikeUBB**, un **prototipo conceptual nacido de una propuesta de tesis descartada** que igualmente fue llevado a maqueta funcional (en Android con Kotlin/Jetpack Compose/Room y en esta versión web) para explorar cómo se vería y operaría una app de bicicleteros en la **Universidad del Bío-Bío (Campus Concepción)**. Todos los datos, cupos y alertas son simulados localmente en el navegador (`localStorage`), sin backend ni despliegue oficial.
+Réplica web 100% frontend e interactiva de **BikeUBB**, una **aplicación Android nativa creada desde cero** en **Kotlin, Jetpack Compose, Material 3, MVVM, Room SQLite y ZXing QR**. Nació como una propuesta de tesis que finalmente fue descartada; si bien se mantiene como **maqueta funcional** y no llegó a desplegarse oficialmente en la **Universidad del Bío-Bío (Campus Concepción)**, esta versión web permite recorrer sus pantallas y flujos desde el navegador sin instalar el APK, usando datos simulados localmente en `localStorage`.
 
-## Flujos simulados en la maqueta
+## Flujos simulados en la réplica web
 
 - **Acceso por roles simulados**: vista **Estudiante** y vista **Guardia de Campus** (además de pantalla de inicio de sesión UBB y registro de prueba).
 - **Estacionamiento mediante QR**: escáner simulado, ingreso manual de puesto, generación de código QR, selección de vehículo y cronómetro activo.
@@ -17,6 +17,6 @@ npm install
 npm run dev
 ```
 
-## Código fuente del prototipo Android
+## Código fuente Android nativo
 
-Repositorio del prototipo Android (Kotlin): [SrTimin/UBB_BICICLETAS](https://github.com/SrTimin/UBB_BICICLETAS)
+Repositorio con el proyecto Android nativo completo (compilable a APK): [SrTimin/UBB_BICICLETAS](https://github.com/SrTimin/UBB_BICICLETAS)
