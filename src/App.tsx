@@ -328,7 +328,7 @@ export function App() {
       <div className="flex items-center justify-between gap-2 border-b border-[#D6E0EC] bg-white px-3 py-2 text-xs lg:hidden">
         <div className="flex items-center gap-1.5 font-semibold text-[#002D54]">
           <Smartphone className="size-3.5 text-[#3898EC]" />
-          <span>Demo Web BikeUBB</span>
+          <span>Maqueta Web BikeUBB</span>
         </div>
         <div className="flex items-center gap-1.5">
           <button
@@ -345,7 +345,7 @@ export function App() {
           <button
             type="button"
             onClick={store.resetDemoData}
-            title="Restablecer demo"
+            title="Restablecer maqueta"
             className="rounded-md border border-[#D6E0EC] p-1 text-[#4F6074]"
           >
             <RotateCcw className="size-3.5" />
@@ -367,27 +367,29 @@ export function App() {
           </div>
         </div>
 
-        {/* Panel lateral de control y guía de evaluación */}
+        {/* Panel lateral de contexto y guía de la maqueta */}
         <aside className="w-full max-w-md space-y-5">
           <div>
             <div className="inline-flex items-center gap-2 rounded-full border border-[#002D54]/15 bg-white px-3 py-1 text-xs font-semibold text-[#002D54] shadow-2xs">
               <span className="size-2 rounded-full bg-[#3898EC]" />
-              <span>Demo interactiva 100% frontend · Sin backend</span>
+              <span>Maqueta conceptual · Idea de tesis descartada</span>
             </div>
             <h1 className="mt-3 text-3xl font-extrabold tracking-tight text-[#002D54]">
               BikeUBB
             </h1>
             <p className="mt-1.5 text-sm leading-relaxed text-[#4F6074]">
-              Réplica funcional en navegador de la app móvil nativa Android (Kotlin, Jetpack
-              Compose, Room y ZXing QR) para el control de bicicleteros y asistencia de guardias en
-              la <strong>Universidad del Bío-Bío · Campus Concepción</strong>.
+              Maqueta interactiva nacida de una propuesta de tesis descartada para explorar cómo se
+              vería y operaría una app de bicicleteros en la{" "}
+              <strong>Universidad del Bío-Bío · Campus Concepción</strong>. Funciona 100% en el
+              navegador con datos simulados (<code className="font-mono text-xs">localStorage</code>
+              ), sin backend ni despliegue oficial.
             </p>
           </div>
 
           {/* Accesos directos de rol */}
           <div className="rounded-2xl border border-[#D6E0EC] bg-white p-4 shadow-xs">
             <div className="text-[11px] font-bold uppercase tracking-wider text-[#4F6074]">
-              Cambiar vista / Rol en vivo
+              Explorar vistas / Cambiar rol
             </div>
             <div className="mt-2.5 grid grid-cols-3 gap-2">
               <button
@@ -442,7 +444,7 @@ export function App() {
 
             <div className="mt-3 flex items-center justify-between border-t border-[#D6E0EC] pt-3 text-xs">
               <span className="text-[#4F6074]">
-                Cupos libres: <strong className="text-[#002D54]">{totalAvailable}/{totalCapacity}</strong> · Alarmas:{" "}
+                Cupos simulados: <strong className="text-[#002D54]">{totalAvailable}/{totalCapacity}</strong> · Alarmas:{" "}
                 <strong className={activeAlertsCount > 0 ? "text-[#B91C1C]" : "text-[#0F1B29]"}>
                   {activeAlertsCount}
                 </strong>
@@ -466,22 +468,22 @@ export function App() {
           <div className="rounded-2xl border border-[#D6E0EC] bg-white p-4 shadow-xs">
             <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-[#4F6074]">
               <BellRing className="size-3.5 text-[#B91C1C]" />
-              <span>Prueba el flujo completo en 3 pasos</span>
+              <span>Flujos simulados para probar</span>
             </div>
             <ol className="mt-2.5 space-y-2 text-xs leading-relaxed text-[#4F6074]">
               <li>
-                <strong className="text-[#0F1B29]">1. Estaciona con QR:</strong> Pulsa el botón
-                central de QR o elige un puesto libre desde <em>Campus</em> para activar el
-                cronómetro en vivo.
+                <strong className="text-[#0F1B29]">1. Ingreso por QR simulado:</strong> Pulsa el
+                botón central de QR o elige un puesto libre desde <em>Campus</em> para probar el
+                registro de entrada y el cronómetro.
               </li>
               <li>
-                <strong className="text-[#0F1B29]">2. Llama al guardia más cercano:</strong> En{" "}
+                <strong className="text-[#0F1B29]">2. Aviso al guardia más cercano:</strong> En{" "}
                 <em>Inicio</em> pulsa <strong>Llamar a un guardia</strong> y cambia de bicicletero
-                para ver el cálculo automático de distancia hacia Carlos, Patricia o Roberto.
+                para ver el cálculo simulado de distancia hacia Carlos, Patricia o Roberto.
               </li>
               <li>
-                <strong className="text-[#0F1B29]">3. Recibe la alarma como guardia:</strong> Cambia
-                a <strong>Guardia</strong> para escuchar la alarma sonora en vivo, responder{" "}
+                <strong className="text-[#0F1B29]">3. Respuesta en vista Guardia:</strong> Cambia
+                a <strong>Guardia</strong> para probar la alerta sonora simulada, responder{" "}
                 <em>Acudir ahora</em> y ver la actualización en la vista estudiante.
               </li>
             </ol>
@@ -496,7 +498,7 @@ export function App() {
               className="inline-flex items-center gap-1.5 rounded-full bg-[#002D54] px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#001D38]"
             >
               <Github className="size-3.5" />
-              <span>Código Android (Kotlin)</span>
+              <span>Código del prototipo (Kotlin)</span>
               <ArrowUpRight className="size-3.5" />
             </a>
             <a

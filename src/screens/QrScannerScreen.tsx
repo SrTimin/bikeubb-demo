@@ -146,7 +146,7 @@ export function QrScannerScreen({
             Escáner QR (Simulador Web)
           </h3>
           <p className="mt-1 text-center text-[11px] text-[#4F6074]">
-            En la app Android nativa utiliza la cámara real con ZXing. Aquí puedes simular la lectura instantánea.
+            En el prototipo Android utiliza la cámara con ZXing. En esta maqueta web puedes simular la lectura instantánea.
           </p>
           <div className="relative mx-auto mt-3 flex size-52 items-center justify-center overflow-hidden rounded-xl bg-[#0B1520]">
             {qrDataUrl && <img src={qrDataUrl} alt="" className="size-36 opacity-85" />}

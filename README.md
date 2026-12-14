@@ -1,14 +1,14 @@
-# BikeUBB — Demo Web Interactiva
+# BikeUBB — Maqueta Web Interactiva
 
-Demostración web 100% frontend e interactiva de **BikeUBB**, la aplicación móvil Android nativa (Kotlin, Jetpack Compose, Material 3, Room SQLite y ZXing QR) para la gestión y seguridad de bicicleteros en la **Universidad del Bío-Bío (Campus Concepción)**.
+Maqueta web 100% frontend e interactiva de **BikeUBB**, un **prototipo conceptual nacido de una propuesta de tesis descartada** que igualmente fue llevado a maqueta funcional (en Android con Kotlin/Jetpack Compose/Room y en esta versión web) para explorar cómo se vería y operaría una app de bicicleteros en la **Universidad del Bío-Bío (Campus Concepción)**. Todos los datos, cupos y alertas son simulados localmente en el navegador (`localStorage`), sin backend ni despliegue oficial.
 
-## Funcionalidades incluidas en la demo
+## Flujos simulados en la maqueta
 
-- **Acceso completo por roles**: vista **Estudiante** y vista **Guardia de Campus** (además de pantalla de inicio de sesión institucional UBB y registro de estudiantes).
-- **Estacionamiento mediante QR**: escáner simulado, ingreso manual de puesto, generación de código QR en vivo, selección de vehículo y cronómetro activo en tiempo real.
-- **Mapa interactivo del campus**: 5 bicicleteros reales de Campus Concepción (`GANTES`, `ING`, `BIBLIO`, `GIM`, `FACE`) con disponibilidad en vivo, filtros y selección por puesto (#1–#80).
-- **Llamado y alarma al guardia más cercano**: cálculo automático de proximidad en metros entre el bicicletero y los 3 guardias en turno (**Carlos Mendoza**, **Patricia Morales** y **Roberto Díaz**), con alarma sonora (Web Audio API), vibración y flujo de confirmación (*Alarma enviada → En camino → Atendida*).
-- **Gestión de vehículos, historial con estimación de CO₂ y bitácora de incidencias**: con persistencia local en `localStorage` y botón para restablecer los datos de prueba en cualquier momento.
+- **Acceso por roles simulados**: vista **Estudiante** y vista **Guardia de Campus** (además de pantalla de inicio de sesión UBB y registro de prueba).
+- **Estacionamiento mediante QR**: escáner simulado, ingreso manual de puesto, generación de código QR, selección de vehículo y cronómetro activo.
+- **Esquema interactivo del campus**: 5 sectores del Campus Concepción (`GANTES`, `ING`, `BIBLIO`, `GIM`, `FACE`) con disponibilidad simulada, filtros y selección por puesto (#1–#80).
+- **Aviso y alerta al guardia más cercano**: simulación de proximidad en metros entre el bicicletero y 3 guardias de prueba (**Carlos Mendoza**, **Patricia Morales** y **Roberto Díaz**), con alerta sonora (Web Audio API), vibración y flujo de confirmación (*Alarma enviada → En camino → Atendida*).
+- **Gestión de vehículos, historial con estimación de CO₂ y bitácora de incidencias**: con persistencia local en `localStorage` y botón para restablecer los datos simulados en cualquier momento.
 
 ## Desarrollo local
 
@@ -17,6 +17,6 @@ npm install
 npm run dev
 ```
 
-## Código fuente Android
+## Código fuente del prototipo Android
 
-Repositorio original de la app Android nativa: [SrTimin/UBB_BICICLETAS](https://github.com/SrTimin/UBB_BICICLETAS)
+Repositorio del prototipo Android (Kotlin): [SrTimin/UBB_BICICLETAS](https://github.com/SrTimin/UBB_BICICLETAS)
